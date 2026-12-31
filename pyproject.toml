@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "medicare-assistant"
 version = "0.1.0"
-description = "A Medicare policy assistant with RAG."
+description = "Local language model inference experiments for Medicare questions."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Your Name" }]
+authors = [{ name = "Yohannes Azeze" }]
 dependencies = [
   "llama-cpp-python>=0.2.90",
   "chromadb>=0.5.0",
@@ -21,6 +21,10 @@ dependencies = [
   "typer>=0.12.0",
   "rich>=13.7.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/yazeze2/medicare-chat-assistant"
+Author = "https://github.com/yazeze2"
 
 [project.optional-dependencies]
 api = ["fastapi>=0.111.0", "uvicorn>=0.30.0"]
